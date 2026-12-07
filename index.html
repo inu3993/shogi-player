@@ -167,7 +167,7 @@
         <button class="tab" role="tab" id="tab-aikakari" data-game="aikakari" aria-selected="false">相掛かり<small>基本形・代表手順11手</small></button>
         <button class="tab" role="tab" id="tab-ureshino" data-game="ureshino" aria-selected="false">嬉野流<small>基本形・代表手順11手</small></button>
         <button class="tab" role="tab" id="tab-kakugawari-bogin" data-game="kakugawari-bogin" aria-selected="false">角換わり棒銀<small>第3-1図からの定跡・28手</small></button>
-        <button class="tab" role="tab" id="tab-kakugawari-hayakurigin" data-game="kakugawari-hayakurigin" aria-selected="false">角換わり早繰り銀<small>銀矢倉からの変化・2手</small></button>
+        <button class="tab" role="tab" id="tab-kakugawari-hayakurigin" data-game="kakugawari-hayakurigin" aria-selected="false">角換わり早繰り銀<small>仕掛けと継ぎ歩・本筋19手</small></button>
         <button class="tab" role="tab" id="tab-yagura" data-game="yagura" aria-selected="false">矢倉<small>新24手組基本形・代表手順28手</small></button>
         <button class="tab" role="tab" id="tab-tokin" data-game="tokin" aria-selected="false">頭金<small>基本形・▲1二金で詰み</small></button>
         <button class="tab" role="tab" id="tab-kakugawari-migigyoku" data-game="kakugawari-migigyoku" aria-selected="false">角換わり右玉<small>基本形・代表手順40手</small></button>
@@ -371,15 +371,99 @@
         },
         "kakugawari-hayakurigin": {
           title: "角換わり早繰り銀",
-          players: "角換わり早繰り銀 ― 銀矢倉の形から△3五歩▲同銀までの変化2手（Wikipedia「角換わり」第6-17図）",
-          highlight: "角換わり早繰り銀に対して後手が銀矢倉に組んだ形から、後手が△3五歩と突いて▲同銀と取らせる変化を示した盤です。記事では、このあと後手の8筋の継ぎ歩攻めも有力とされています。",
-          article: "https://sorita08shogi.hatenablog.com/entry/2026/11/21/102807",
+          players: "角換わり早繰り銀 ― 基本形から▲3五歩の仕掛け、後手の継ぎ歩カウンター、2筋の攻め合いまで（本筋19手）",
+          highlight: "早繰り銀の仕掛けは▲3五歩△同歩▲同銀。後手は△8六歩▲同歩△8五歩の継ぎ歩で反撃し、先手は2筋を突破して▲6六角と攻め合う展開を示した盤です。",
+          article: "https://note.com/shogi_memo/n/nbcf3367cc8e6",
           startAt: "end",
-          jumps: [{ label: "銀矢倉の形", ply: 0 }, { label: "▲同銀まで（2手目）", ply: 2 }],
+          jumps: [{ label: "基本形", ply: 0 }, { label: "▲同銀まで（3手目）", ply: 3 }, { label: "継ぎ歩△8五歩まで（6手目）", ply: 6 }, { label: "▲6六角まで（19手目）", ply: 19 }],
+          realEnd: 19,
+          noteTitle: "この盤について",
+          note: "この盤は記事「角換わり早繰り銀とは？」の本筋19手です。基本形はWikipedia「早繰り銀」の「角換わり早繰り銀の例」の図の1手前で、▲3五歩を指すと同図と一致することを確認しています。仕掛けと継ぎ歩は定番の応酬、攻め合い以下は同項目が引く研究書『イメージと読みの将棋観2』の手順を再構成したもので、全19手が合法手として通ることを機械検証しています。なお、以前この盤に収録されていた銀矢倉の2手データは、局面データに誤り（後手の桂の欠落など）があったため、この検証済みデータに差し替えました。",
+          sfens: ["ln2k2nl/1r2g1g2/p1p1ppspp/3ps1p2/1p5P1/2P2SP2/PPSPPP2P/2GK3R1/LN3G1NL b Bb 1", "ln2k2nl/1r2g1g2/p1p1ppspp/3ps1p2/1p4PP1/2P2S3/PPSPPP2P/2GK3R1/LN3G1NL w Bb 2", "ln2k2nl/1r2g1g2/p1p1ppspp/3ps4/1p4pP1/2P2S3/PPSPPP2P/2GK3R1/LN3G1NL b Bbp 3", "ln2k2nl/1r2g1g2/p1p1ppspp/3ps4/1p4SP1/2P6/PPSPPP2P/2GK3R1/LN3G1NL w BPbp 4", "ln2k2nl/1r2g1g2/p1p1ppspp/3ps4/6SP1/1pP6/PPSPPP2P/2GK3R1/LN3G1NL b BPbp 5", "ln2k2nl/1r2g1g2/p1p1ppspp/3ps4/6SP1/1PP6/P1SPPP2P/2GK3R1/LN3G1NL w B2Pbp 6", "ln2k2nl/1r2g1g2/p1p1ppspp/3ps4/1p4SP1/1PP6/P1SPPP2P/2GK3R1/LN3G1NL b B2Pb 7", "ln2k2nl/1r2g1g2/p1p1ppspp/3ps2P1/1p4S2/1PP6/P1SPPP2P/2GK3R1/LN3G1NL w B2Pb 8", "ln2k2nl/1r2g1g2/p1p1pps1p/3ps2p1/1p4S2/1PP6/P1SPPP2P/2GK3R1/LN3G1NL b B2Pbp 9", "ln2k2nl/1r2g1g2/p1p1pps1p/3ps2S1/1p7/1PP6/P1SPPP2P/2GK3R1/LN3G1NL w B3Pbp 10", "ln2k2nl/1r2g1g2/p1p1pp2p/3ps2s1/1p7/1PP6/P1SPPP2P/2GK3R1/LN3G1NL b B3Pbsp 11", "ln2k2nl/1r2g1g2/p1p1pp2p/3ps2R1/1p7/1PP6/P1SPPP2P/2GK5/LN3G1NL w BS3Pbsp 12", "ln2k2nl/1r2g1g2/p1p1pp1pp/3ps2R1/1p7/1PP6/P1SPPP2P/2GK5/LN3G1NL b BS3Pbs 13", "ln2k2nl/1r2g1g2/p1p1pp1pp/3ps4/1p7/1PP6/P1SPPP2P/2GK3R1/LN3G1NL w BS3Pbs 14", "ln2k2nl/1r2g1g2/p1p1pp1pp/3ps4/9/1pP6/P1SPPP2P/2GK3R1/LN3G1NL b BS3Pbsp 15", "ln2k2nl/1r2g1g2/pPp1pp1pp/3ps4/9/1pP6/P1SPPP2P/2GK3R1/LN3G1NL w BS2Pbsp 16", "ln2k2nl/4g1g2/prp1pp1pp/3ps4/9/1pP6/P1SPPP2P/2GK3R1/LN3G1NL b BS2Pbs2p 17", "ln2k2nl/4g1g2/prp1pp1pp/1P1ps4/9/1pP6/P1SPPP2P/2GK3R1/LN3G1NL w BSPbs2p 18", "ln2k2nl/4g1g2/p1p1pp1pp/1r1ps4/9/1pP6/P1SPPP2P/2GK3R1/LN3G1NL b BSPbs3p 19", "ln2k2nl/4g1g2/p1p1pp1pp/1r1ps4/9/1pPB5/P1SPPP2P/2GK3R1/LN3G1NL w SPbs3p 20"]
+        },
+        "kakugawari-hayakurigin-refute": {
+          title: "角換わり早繰り銀 ― 継ぎ歩を取ると",
+          players: "角換わり早繰り銀 ― 継ぎ歩△8五歩を歩で取った場合の変化（2手）",
+          highlight: "継ぎ歩は、歩で取ると△同飛と飛車が8五に進出して3五の銀に当たります。継ぎ歩は受けずに放置するのが基本です。",
+          article: "https://note.com/shogi_memo/n/nbcf3367cc8e6",
+          startAt: "end",
+          jumps: [{ label: "継ぎ歩の直前", ply: 0 }, { label: "△同飛まで（2手目）", ply: 2 }],
           realEnd: 2,
           noteTitle: "この盤について",
-          note: "この盤は記事「角換わり早繰り銀とは？」の銀矢倉の図（Wikipedia「角換わり」第6-17図）を起点に、記事に明記された△3五歩▲同銀の2手だけを並べたものです。起点局面が第6-17図と一致すること、2手とも合法手として通ることを確認しています。",
-          sfens: ["l6nl/1r2gkg2/2p1pssp1/p2p1pp1p/1p4PP1/P1PP1S2P/1PS1PP3/2G1G2R1/LNK4NL w Bbp 1", "l6nl/1r2gkg2/2p1pssp1/p2p1p2p/1p4pP1/P1PP1S2P/1PS1PP3/2G1G2R1/LNK4NL b Bb2p 2", "l6nl/1r2gkg2/2p1pssp1/p2p1p2p/1p4SP1/P1PP4P/1PS1PP3/2G1G2R1/LNK4NL w BPb2p 3"]
+          note: "この盤は記事「角換わり早繰り銀とは？」の変化で、本筋6手目△8五歩（継ぎ歩）に対して先手が歩で取った場合を示します。全2手が合法手として通ること、△同飛で飛車が3五の銀に当たることを機械確認しています。",
+          sfens: ["ln2k2nl/1r2g1g2/p1p1ppspp/3ps4/1p4SP1/1PP6/P1SPPP2P/2GK3R1/LN3G1NL b B2Pb 7", "ln2k2nl/1r2g1g2/p1p1ppspp/3ps4/1P4SP1/2P6/P1SPPP2P/2GK3R1/LN3G1NL w B3Pb 8", "ln2k2nl/4g1g2/p1p1ppspp/3ps4/1r4SP1/2P6/P1SPPP2P/2GK3R1/LN3G1NL b B3Pbp 9"]
+        },
+        "kakugawari-hayakurigin-henka45": {
+          title: "角換わり早繰り銀 ― △4五銀の受け",
+          players: "角換わり早繰り銀 ― 仕掛けに対する後手の変化△4五銀（3手）",
+          highlight: "▲同銀のあと、後手が△4五銀と銀を進めて受ける変化です。さらに△3六銀と迫る狙いがあります。",
+          article: "https://note.com/shogi_memo/n/nbcf3367cc8e6",
+          startAt: "end",
+          jumps: [{ label: "変化の開始局面", ply: 0 }, { label: "△3六銀まで（3手目）", ply: 3 }],
+          realEnd: 3,
+          noteTitle: "この盤について",
+          note: "この盤は記事「角換わり早繰り銀とは？」の変化で、研究手順に基づきます。全3手が合法手として通ることを機械検証しています。",
+          sfens: ["ln2k2nl/1r2g1g2/p1p1ppspp/3ps4/1p4SP1/2P6/PPSPPP2P/2GK3R1/LN3G1NL w BPbp 4", "ln2k2nl/1r2g1g2/p1p1ppspp/3p5/1p3sSP1/2P6/PPSPPP2P/2GK3R1/LN3G1NL b BPbp 5", "ln2k2nl/1r2g1g2/p1p1ppspp/3p5/1p3sSP1/2P6/PPSPPP2P/2G4R1/LNK2G1NL w BPbp 6", "ln2k2nl/1r2g1g2/p1p1ppspp/3p5/1p4SP1/2P3s2/PPSPPP2P/2G4R1/LNK2G1NL b BPbp 7"]
+        },
+        "kakugawari-hayakurigin-henka65": {
+          title: "角換わり早繰り銀 ― △6五歩の受け",
+          players: "角換わり早繰り銀 ― 仕掛けに対する後手の変化△6五歩（9手）",
+          highlight: "▲同銀のあと、後手が△6五歩と突いて受ける変化です。△6四角と出て先手の飛車に当てる狙いに続きます。",
+          article: "https://note.com/shogi_memo/n/nbcf3367cc8e6",
+          startAt: "end",
+          jumps: [{ label: "変化の開始局面", ply: 0 }, { label: "△6四角まで（9手目）", ply: 9 }],
+          realEnd: 9,
+          noteTitle: "この盤について",
+          note: "この盤は記事「角換わり早繰り銀とは？」の変化で、研究手順に基づきます。全9手が合法手として通ること、△6四角が2八の飛車に当たることを機械検証しています。",
+          sfens: ["ln2k2nl/1r2g1g2/p1p1ppspp/3ps4/1p4SP1/2P6/PPSPPP2P/2GK3R1/LN3G1NL w BPbp 4", "ln2k2nl/1r2g1g2/p1p1ppspp/4s4/1p1p2SP1/2P6/PPSPPP2P/2GK3R1/LN3G1NL b BPbp 5", "ln2k2nl/1r2g1g2/p1p1ppspp/4s2P1/1p1p2S2/2P6/PPSPPP2P/2GK3R1/LN3G1NL w BPbp 6", "ln2k2nl/1r2g1g2/p1p1pps1p/4s2p1/1p1p2S2/2P6/PPSPPP2P/2GK3R1/LN3G1NL b BPb2p 7", "ln2k2nl/1r2g1g2/p1p1pps1p/4s2S1/1p1p5/2P6/PPSPPP2P/2GK3R1/LN3G1NL w B2Pb2p 8", "ln2k2nl/1r2g1g2/p1p1pp2p/4s2s1/1p1p5/2P6/PPSPPP2P/2GK3R1/LN3G1NL b B2Pbs2p 9", "ln2k2nl/1r2g1g2/p1p1pp2p/4s2R1/1p1p5/2P6/PPSPPP2P/2GK5/LN3G1NL w BS2Pbs2p 10", "ln2k2nl/1r2g1g2/p1p1pp1pp/4s2R1/1p1p5/2P6/PPSPPP2P/2GK5/LN3G1NL b BS2Pbsp 11", "ln2k2nl/1r2g1g2/p1p1pp1pp/4s4/1p1p5/2P6/PPSPPP2P/2GK3R1/LN3G1NL w BS2Pbsp 12", "ln2k2nl/1r2g1g2/p1p1pp1pp/3bs4/1p1p5/2P6/PPSPPP2P/2GK3R1/LN3G1NL b BS2Psp 13"]
+        },
+        "kakugawari-hayakurigin-yagura": {
+          title: "角換わり早繰り銀 ― 銀矢倉で受けた形",
+          players: "角換わり早繰り銀 ― 後手が銀矢倉に組んだ形での応酬（5手）",
+          highlight: "後手が銀矢倉に組んだ形では、後手から△3五歩と突いて▲同銀と取らせる変化があり、その後も8筋の継ぎ歩が狙いになります。",
+          article: "https://note.com/shogi_memo/n/nbcf3367cc8e6",
+          startAt: "end",
+          jumps: [{ label: "銀矢倉の形", ply: 0 }, { label: "▲同銀まで（2手目）", ply: 2 }, { label: "継ぎ歩まで（5手目）", ply: 5 }],
+          realEnd: 5,
+          noteTitle: "この盤について",
+          note: "この盤は記事「角換わり早繰り銀とは？」の銀矢倉の変化です。開始局面はWikipedia「角換わり」第6-17図で、盤面図からSFENを再導出しました（以前使われていた保存データは駒数が合わず誤りでした）。全5手が合法手として通ることを機械検証しています。",
+          sfens: ["ln5nl/1r2gkg2/2p1pssp1/p2p1pp1p/1p4PP1/P1PP1S2P/1PS1PP3/2G1G2R1/LNK4NL w Bb 1", "ln5nl/1r2gkg2/2p1pssp1/p2p1p2p/1p4pP1/P1PP1S2P/1PS1PP3/2G1G2R1/LNK4NL b Bbp 2", "ln5nl/1r2gkg2/2p1pssp1/p2p1p2p/1p4SP1/P1PP4P/1PS1PP3/2G1G2R1/LNK4NL w BPbp 3", "ln5nl/1r2gkg2/2p1pssp1/p2p1p2p/6SP1/PpPP4P/1PS1PP3/2G1G2R1/LNK4NL b BPbp 4", "ln5nl/1r2gkg2/2p1pssp1/p2p1p2p/6SP1/PPPP4P/2S1PP3/2G1G2R1/LNK4NL w B2Pbp 5", "ln5nl/1r2gkg2/2p1pssp1/p2p1p2p/1p4SP1/PPPP4P/2S1PP3/2G1G2R1/LNK4NL b B2Pb 6"]
+        },
+        "kakugawari-hayakurigin-yagura-refute": {
+          title: "角換わり早繰り銀 ― 銀矢倉形で継ぎ歩を取ると",
+          players: "角換わり早繰り銀 ― 銀矢倉の形で継ぎ歩を歩で取った場合の変化（2手）",
+          highlight: "銀矢倉の形でも、継ぎ歩を歩で取ると△同飛で飛車が進出し、3五の銀に当たります。",
+          article: "https://note.com/shogi_memo/n/nbcf3367cc8e6",
+          startAt: "end",
+          jumps: [{ label: "継ぎ歩の直前", ply: 0 }, { label: "△同飛まで（2手目）", ply: 2 }],
+          realEnd: 2,
+          noteTitle: "この盤について",
+          note: "この盤は記事「角換わり早繰り銀とは？」の変化です。全2手が合法手として通ること、△同飛が3五の銀に当たることを機械確認しています。",
+          sfens: ["ln5nl/1r2gkg2/2p1pssp1/p2p1p2p/1p4SP1/PPPP4P/2S1PP3/2G1G2R1/LNK4NL b B2Pb 6", "ln5nl/1r2gkg2/2p1pssp1/p2p1p2p/1P4SP1/P1PP4P/2S1PP3/2G1G2R1/LNK4NL w B3Pb 7", "ln5nl/4gkg2/2p1pssp1/p2p1p2p/1r4SP1/P1PP4P/2S1PP3/2G1G2R1/LNK4NL b B3Pbp 8"]
+        },
+        "kakugawari-hayakurigin-ai": {
+          title: "相早繰り銀",
+          players: "相早繰り銀 ― 両者が早繰り銀に構えた形の応酬（10手）",
+          highlight: "後手も早繰り銀に構える相早繰り銀では、後手の継ぎ歩の反撃で形勢が動く展開になります。",
+          article: "https://note.com/shogi_memo/n/nbcf3367cc8e6",
+          startAt: "end",
+          jumps: [{ label: "相早繰り銀の形", ply: 0 }, { label: "最終形（10手目）", ply: 10 }],
+          realEnd: 10,
+          noteTitle: "この盤について",
+          note: "この盤は記事「角換わり早繰り銀とは？」の相早繰り銀の変化です。開始局面はWikipedia「角換わり」第6-18図で、盤面図からSFENを再導出しました。全10手が合法手として通ることを機械検証しています。",
+          sfens: ["ln1g3nl/1r2k1g2/p2pppspp/2ps5/1p4SP1/1PP6/P1SPPP2P/2G1K2R1/LN3G1NL b BPbp 1", "ln1g3nl/1r2k1g2/p2pppspp/2ps2P2/1p4SP1/1PP6/P1SPPP2P/2G1K2R1/LN3G1NL w Bbp 2", "ln1g3nl/1r2k1gs1/p2ppp1pp/2ps2P2/1p4SP1/1PP6/P1SPPP2P/2G1K2R1/LN3G1NL b Bbp 3", "ln1g3nl/1r2k1gs1/p2ppp1pp/2ps2PP1/1p4S2/1PP6/P1SPPP2P/2G1K2R1/LN3G1NL w Bbp 4", "ln1g3nl/1r2k1gs1/p2ppp2p/2ps2Pp1/1p4S2/1PP6/P1SPPP2P/2G1K2R1/LN3G1NL b Bb2p 5", "ln1g3nl/1r2k1gs1/p2ppp2p/2ps2PR1/1p4S2/1PP6/P1SPPP2P/2G1K4/LN3G1NL w BPb2p 6", "ln1g3nl/1r2k1gs1/p2ppp2p/2ps2PR1/6S2/1pP6/P1SPPP2P/2G1K4/LN3G1NL b BPb3p 7", "ln1g3nl/1r2k1gs1/p2ppp2p/2ps2PR1/6S2/1pP6/P1SPPP2P/1PG1K4/LN3G1NL w Bb3p 8", "ln1g3nl/4k1gs1/p2ppp2p/2ps2PR1/1r4S2/1pP6/P1SPPP2P/1PG1K4/LN3G1NL b Bb3p 9", "ln1g3nl/4k1gs1/p2ppp2p/2ps2PR1/1r7/1pP2S3/P1SPPP2P/1PG1K4/LN3G1NL w Bb3p 10", "ln1g3nl/4k1gs1/p2ppp2p/2ps2PR1/1r5p1/1pP2S3/P1SPPP2P/1PG1K4/LN3G1NL b Bb2p 11"]
+        },
+        "kakugawari-hayakurigin-ref16": {
+          title: "角換わり早繰り銀 ― 仕掛けを急いだ形（参考局面）",
+          players: "角換わり早繰り銀 ― 仕掛けを急ぐと失敗する形の参考局面",
+          highlight: "形が整う前に仕掛けを急いだ形です。仕掛けのタイミングを誤ると、攻めが続かなくなります。",
+          article: "https://note.com/shogi_memo/n/nbcf3367cc8e6",
+          startAt: "end",
+          jumps: [{ label: "参考局面", ply: 0 }],
+          realEnd: 0,
+          noteTitle: "この盤について",
+          note: "この盤は記事「角換わり早繰り銀とは？」の参考局面で、Wikipedia「角換わり」第6-16図を盤面図から再導出したものです。",
+          sfens: ["l2gk2nl/1r4g2/p1npppspp/2ps2p2/1p5P1/2P2SP2/PPSPPP2P/2GK3R1/LN3G1NL b Bb 1"]
         },
         "yagura": {
           title: "矢倉 新24手組基本形",
