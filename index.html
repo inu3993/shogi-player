@@ -182,6 +182,12 @@
         <button class="tab" role="tab" id="tab-gokigen-chokyusen" data-game="gokigen-chokyusen" aria-selected="false">ゴキゲン中飛車 ▲5八金右超急戦<small>決戦の超急戦・21手</small></button>
         <button class="tab" role="tab" id="tab-gokigen-chosoku" data-game="gokigen-chosoku" aria-selected="false">ゴキゲン中飛車 超速▲3七銀<small>居飛車の急戦・16手</small></button>
         <button class="tab" role="tab" id="tab-gokigen-maruyama" data-game="gokigen-maruyama" aria-selected="false">ゴキゲン中飛車 丸山ワクチン<small>角交換の対策・10手</small></button>
+        <button class="tab" role="tab" id="tab-ishida-hongumi" data-game="ishida-hongumi" aria-selected="false">石田流 本組<small>三間飛車の理想形・代表手順23手</small></button>
+        <button class="tab" role="tab" id="tab-ishida-haya" data-game="ishida-haya" aria-selected="false">石田流 早石田<small>角道を止めない急戦・15手</small></button>
+        <button class="tab" role="tab" id="tab-ishida-shin-haya" data-game="ishida-shin-haya" aria-selected="false">石田流 新・早石田<small>鈴木流急戦・17手</small></button>
+        <button class="tab" role="tab" id="tab-ishida-mashida" data-game="ishida-mashida" aria-selected="false">石田流 升田式石田流<small>▲4八玉からの構え・11手</small></button>
+        <button class="tab" role="tab" id="tab-ishida-uke" data-game="ishida-uke" aria-selected="false">石田流 早石田への受け<small>△7二金の受け・14手</small></button>
+        <button class="tab" role="tab" id="tab-ishida-343" data-game="ishida-343" aria-selected="false">石田流 3・4・3戦法<small>後手番の石田流・12手</small></button>
         <button class="tab" role="tab" id="tab-tokin" data-game="tokin" aria-selected="false">頭金<small>基本形・▲1二金で詰み</small></button>
         <button class="tab" role="tab" id="tab-kakugawari-migigyoku" data-game="kakugawari-migigyoku" aria-selected="false">角換わり右玉<small>基本形・代表手順40手</small></button>
         <button class="tab" role="tab" id="tab-sodebisha-habu" data-game="sodebisha-habu" aria-selected="false">袖飛車 羽生式<small>後手の袖飛車・代表手順19手</small></button>
@@ -694,6 +700,78 @@
           noteTitle: "この盤について",
           note: "この盤はゴキゲン中飛車の基本形から、丸山ワクチン（新丸山ワクチン）の手順10手までを再現したものです。Wikipedia「ゴキゲン中飛車」の丸山ワクチンの項に沿い、全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています。",
           sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/pppp1p1pp/4p1p2/9/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/pppp1p1pp/4p1p2/7P1/2P6/PP1PPPP1P/1B5R1/LNSGKGSNL w - 6","lnsgkgsnl/4r2b1/pppp1p1pp/4p1p2/7P1/2P6/PP1PPPP1P/1B5R1/LNSGKGSNL b - 7","lnsgkgsnl/4r2+B1/pppp1p1pp/4p1p2/7P1/2P6/PP1PPPP1P/7R1/LNSGKGSNL w B 8","lnsgkg1nl/4r2s1/pppp1p1pp/4p1p2/7P1/2P6/PP1PPPP1P/7R1/LNSGKGSNL b Bb 9","lnsgkg1nl/4r2s1/pppp1p1pp/4p1p2/7P1/2P6/PP1PPPP1P/2S4R1/LN1GKGSNL w Bb 10","lnsg1g1nl/3kr2s1/pppp1p1pp/4p1p2/7P1/2P6/PP1PPPP1P/2S4R1/LN1GKGSNL b Bb 11"]
+        },
+        "ishida-hongumi": {
+          title: "石田流三間飛車 本組",
+          players: "石田流本組 ― 角道を止める先手三間飛車。▲7六歩△3四歩▲6六歩△8四歩▲7八飛△8五歩▲7五歩△6二銀▲7六飛△4二玉▲7七桂△5二金右▲9六歩△3二金▲9七角△5四歩▲3八銀△5三銀▲4六歩△6四歩▲4七銀△4四歩▲5六銀まで（23手目まで）。飛7六・桂7七・角9七・銀5六の理想形",
+          highlight: "石田流本組は、飛車を7六に浮かせ、桂を7七に跳ね、角を9七に置く三間飛車の理想形です。銀を5六に繰り出して中央に利かせ、ここから美濃囲いに組んで戦います。",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲7六飛の直前（8手目）", ply: 8 },{ label: "▲9七角の直前（14手目）", ply: 14 },{ label: "▲5六銀の直前（22手目）", ply: 22 }],
+          realEnd: 23,
+          noteTitle: "この盤について",
+          note: "この盤は石田流本組の基本形までの代表手順23手を再現したものです。Wikipedia「石田流」の図1-Aの理想形（飛7六・桂7七・角9七・銀5六・歩7五・歩6六・歩9六）に到達し、全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/9/2PP5/PP2PPPPP/1BR6/LNSGKGSNL w - 6","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1p7/2PP5/PP2PPPPP/1BR6/LNSGKGSNL b - 7","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/3P5/PP2PPPPP/1BR6/LNSGKGSNL w - 8","ln1gkgsnl/1r1s3b1/p1pppp1pp/6p2/1pP6/3P5/PP2PPPPP/1BR6/LNSGKGSNL b - 9","ln1gkgsnl/1r1s3b1/p1pppp1pp/6p2/1pP6/2RP5/PP2PPPPP/1B7/LNSGKGSNL w - 10","ln1g1gsnl/1r1s1k1b1/p1pppp1pp/6p2/1pP6/2RP5/PP2PPPPP/1B7/LNSGKGSNL b - 11","ln1g1gsnl/1r1s1k1b1/p1pppp1pp/6p2/1pP6/2RP5/PPN1PPPPP/1B7/L1SGKGSNL w - 12","ln3gsnl/1r1sgk1b1/p1pppp1pp/6p2/1pP6/2RP5/PPN1PPPPP/1B7/L1SGKGSNL b - 13","ln3gsnl/1r1sgk1b1/p1pppp1pp/6p2/1pP6/P1RP5/1PN1PPPPP/1B7/L1SGKGSNL w - 14","ln4snl/1r1sgkgb1/p1pppp1pp/6p2/1pP6/P1RP5/1PN1PPPPP/1B7/L1SGKGSNL b - 15","ln4snl/1r1sgkgb1/p1pppp1pp/6p2/1pP6/P1RP5/BPN1PPPPP/9/L1SGKGSNL w - 16","ln4snl/1r1sgkgb1/p1pp1p1pp/4p1p2/1pP6/P1RP5/BPN1PPPPP/9/L1SGKGSNL b - 17","ln4snl/1r1sgkgb1/p1pp1p1pp/4p1p2/1pP6/P1RP5/BPN1PPPPP/6S2/L1SGKG1NL w - 18","ln4snl/1r2gkgb1/p1ppsp1pp/4p1p2/1pP6/P1RP5/BPN1PPPPP/6S2/L1SGKG1NL b - 19","ln4snl/1r2gkgb1/p1ppsp1pp/4p1p2/1pP6/P1RP1P3/BPN1P1PPP/6S2/L1SGKG1NL w - 20","ln4snl/1r2gkgb1/p1p1sp1pp/3pp1p2/1pP6/P1RP1P3/BPN1P1PPP/6S2/L1SGKG1NL b - 21","ln4snl/1r2gkgb1/p1p1sp1pp/3pp1p2/1pP6/P1RP1P3/BPN1PSPPP/9/L1SGKG1NL w - 22","ln4snl/1r2gkgb1/p1p1s2pp/3pppp2/1pP6/P1RP1P3/BPN1PSPPP/9/L1SGKG1NL b - 23","ln4snl/1r2gkgb1/p1p1s2pp/3pppp2/1pP6/P1RPSP3/BPN1P1PPP/9/L1SGKG1NL w - 24"]
+        },
+        "ishida-haya": {
+          title: "石田流 早石田",
+          players: "早石田 ― 角道を止めずに仕掛ける石田流。▲7六歩△3四歩▲7五歩△8四歩▲7八飛△8五歩▲4八玉△6二銀▲7四歩△同歩▲2二角成△同銀▲5五角△7三銀▲7四飛まで（15手目まで）",
+          highlight: "早石田は、角道を止めずに▲7五歩と突いて▲7四歩と仕掛ける急戦です。△同歩に▲2二角成△同銀▲5五角と角を打ち、△7三銀に▲7四飛と飛車をぶつけます。",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲7四歩の直前（8手目）", ply: 8 },{ label: "▲5五角の直前（12手目）", ply: 12 },{ label: "△7三銀の直前（13手目）", ply: 13 }],
+          realEnd: 15,
+          noteTitle: "この盤について",
+          note: "この盤は早石田の仕掛け15手までを再現したものです。Wikipedia「石田流」の早石田戦法の定跡手順に沿い、全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/2P6/9/PP1PPPPPP/1BR6/LNSGKGSNL w - 6","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR6/LNSGKGSNL b - 7","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR2K3/LNSG1GSNL w - 8","ln1gkgsnl/1r1s3b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR2K3/LNSG1GSNL b - 9","ln1gkgsnl/1r1s3b1/p1pppp1pp/2P3p2/1p7/9/PP1PPPPPP/1BR2K3/LNSG1GSNL w - 10","ln1gkgsnl/1r1s3b1/p2ppp1pp/2p3p2/1p7/9/PP1PPPPPP/1BR2K3/LNSG1GSNL b p 11","ln1gkgsnl/1r1s3+B1/p2ppp1pp/2p3p2/1p7/9/PP1PPPPPP/2R2K3/LNSG1GSNL w Bp 12","ln1gkg1nl/1r1s3s1/p2ppp1pp/2p3p2/1p7/9/PP1PPPPPP/2R2K3/LNSG1GSNL b Bbp 13","ln1gkg1nl/1r1s3s1/p2ppp1pp/2p3p2/1p2B4/9/PP1PPPPPP/2R2K3/LNSG1GSNL w bp 14","ln1gkg1nl/1r5s1/p1sppp1pp/2p3p2/1p2B4/9/PP1PPPPPP/2R2K3/LNSG1GSNL b bp 15","ln1gkg1nl/1r5s1/p1sppp1pp/2R3p2/1p2B4/9/PP1PPPPPP/5K3/LNSG1GSNL w Pbp 16"]
+        },
+        "ishida-shin-haya": {
+          title: "石田流 新・早石田（鈴木流）",
+          players: "新・早石田 ― 鈴木大介九段が開発した早石田の新形。▲7六歩△3四歩▲7五歩△8四歩▲7八飛△8五歩▲7四歩△同歩▲同飛△8八角成▲同銀△6五角▲5六角△7四角▲同角△6二金▲5五角まで（17手目まで）。2005年第32回升田幸三賞",
+          highlight: "新・早石田は、▲7四歩△同歩▲同飛に△8八角成▲同銀△6五角と角を切られても、▲5六角と返して△7四角に▲同角、△6二金に▲5五角と飛車と香の両取りをかける仕掛けです。",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲7四歩の直前（6手目）", ply: 6 },{ label: "△6五角の直前（11手目）", ply: 11 },{ label: "▲5五角の直前（16手目）", ply: 16 }],
+          realEnd: 17,
+          noteTitle: "この盤について",
+          note: "この盤は新・早石田（鈴木流）の仕掛け17手までを再現したものです。Wikipedia「石田流」の図4-A〜図4-Cの手順に沿い、全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/2P6/9/PP1PPPPPP/1BR6/LNSGKGSNL w - 6","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR6/LNSGKGSNL b - 7","lnsgkgsnl/1r5b1/p1pppp1pp/2P3p2/1p7/9/PP1PPPPPP/1BR6/LNSGKGSNL w - 8","lnsgkgsnl/1r5b1/p2ppp1pp/2p3p2/1p7/9/PP1PPPPPP/1BR6/LNSGKGSNL b p 9","lnsgkgsnl/1r5b1/p2ppp1pp/2R3p2/1p7/9/PP1PPPPPP/1B7/LNSGKGSNL w Pp 10","lnsgkgsnl/1r7/p2ppp1pp/2R3p2/1p7/9/PP1PPPPPP/1+b7/LNSGKGSNL b Pbp 11","lnsgkgsnl/1r7/p2ppp1pp/2R3p2/1p7/9/PP1PPPPPP/1S7/LN1GKGSNL w BPbp 12","lnsgkgsnl/1r7/p2ppp1pp/2R3p2/1p1b5/9/PP1PPPPPP/1S7/LN1GKGSNL b BPp 13","lnsgkgsnl/1r7/p2ppp1pp/2R3p2/1p1b5/4B4/PP1PPPPPP/1S7/LN1GKGSNL w Pp 14","lnsgkgsnl/1r7/p2ppp1pp/2b3p2/1p7/4B4/PP1PPPPPP/1S7/LN1GKGSNL b Prp 15","lnsgkgsnl/1r7/p2ppp1pp/2B3p2/1p7/9/PP1PPPPPP/1S7/LN1GKGSNL w BPrp 16","lns1kgsnl/1r1g5/p2ppp1pp/2B3p2/1p7/9/PP1PPPPPP/1S7/LN1GKGSNL b BPrp 17","lns1kgsnl/1r1g5/p2ppp1pp/2B3p2/1p2B4/9/PP1PPPPPP/1S7/LN1GKGSNL w Prp 18"]
+        },
+        "ishida-mashida": {
+          title: "石田流 升田式石田流",
+          players: "升田式石田流 ― 升田幸三実力制第4代名人が考案。▲7六歩△3四歩▲7五歩△8四歩▲7八飛△8五歩▲4八玉△6二銀▲7六飛△4二玉▲7七桂まで（11手目まで）。第30期名人戦第2局で大山康晴十五世名人に勝利",
+          highlight: "升田式石田流は、角道を止めずに▲7五歩と突き、▲4八玉と上がってから▲7六飛と浮く構えです。▲7七桂と跳ねて△4四歩に▲8五桂を狙い、▲9六角も狙いの一手です。",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲4八玉の直前（6手目）", ply: 6 },{ label: "▲7六飛の直前（8手目）", ply: 8 },{ label: "▲7七桂まで（11手目）", ply: 11 }],
+          realEnd: 11,
+          noteTitle: "この盤について",
+          note: "この盤は升田式石田流の出だし11手までを再現したものです。Wikipedia「石田流」の升田式石田流の項（第30期名人戦第2局の進行）に沿い、全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/2P6/9/PP1PPPPPP/1BR6/LNSGKGSNL w - 6","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR6/LNSGKGSNL b - 7","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR2K3/LNSG1GSNL w - 8","ln1gkgsnl/1r1s3b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR2K3/LNSG1GSNL b - 9","ln1gkgsnl/1r1s3b1/p1pppp1pp/6p2/1pP6/2R6/PP1PPPPPP/1B3K3/LNSG1GSNL w - 10","ln1g1gsnl/1r1s1k1b1/p1pppp1pp/6p2/1pP6/2R6/PP1PPPPPP/1B3K3/LNSG1GSNL b - 11","ln1g1gsnl/1r1s1k1b1/p1pppp1pp/6p2/1pP6/2R6/PPNPPPPPP/1B3K3/L1SG1GSNL w - 12"]
+        },
+        "ishida-uke": {
+          title: "石田流 早石田への受け△7二金",
+          players: "早石田への受け ― ▲4八玉△6二銀からの▲7四歩の仕掛けに△7二金と受ける指し方。▲7六歩△3四歩▲7五歩△8四歩▲7八飛△8五歩▲4八玉△6二銀▲7四歩△7二金▲7三歩成△同銀▲7四歩△6四銀まで（14手目まで）",
+          highlight: "早石田の▲7四歩の仕掛けには、△7二金と受ける手があります。▲7三歩成△同銀に▲7四歩と打って△6四銀と受け、仕掛けをいなします。",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲7四歩の直前（8手目）", ply: 8 },{ label: "△7二金の直前（9手目）", ply: 9 },{ label: "▲7三歩成の直前（10手目）", ply: 10 }],
+          realEnd: 14,
+          noteTitle: "この盤について",
+          note: "この盤は早石田の仕掛けに対する△7二金の受け14手までを再現したものです。Wikipedia「石田流」の早石田戦法の項に沿い、全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/2P6/9/PP1PPPPPP/1BR6/LNSGKGSNL w - 6","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR6/LNSGKGSNL b - 7","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR2K3/LNSG1GSNL w - 8","ln1gkgsnl/1r1s3b1/p1pppp1pp/6p2/1pP6/9/PP1PPPPPP/1BR2K3/LNSG1GSNL b - 9","ln1gkgsnl/1r1s3b1/p1pppp1pp/2P3p2/1p7/9/PP1PPPPPP/1BR2K3/LNSG1GSNL w - 10","ln2kgsnl/1rgs3b1/p1pppp1pp/2P3p2/1p7/9/PP1PPPPPP/1BR2K3/LNSG1GSNL b - 11","ln2kgsnl/1rgs3b1/p1+Pppp1pp/6p2/1p7/9/PP1PPPPPP/1BR2K3/LNSG1GSNL w P 12","ln2kgsnl/1rg4b1/p1sppp1pp/6p2/1p7/9/PP1PPPPPP/1BR2K3/LNSG1GSNL b Pp 13","ln2kgsnl/1rg4b1/p1sppp1pp/2P3p2/1p7/9/PP1PPPPPP/1BR2K3/LNSG1GSNL w p 14","ln2kgsnl/1rg4b1/p2ppp1pp/2Ps2p2/1p7/9/PP1PPPPPP/1BR2K3/LNSG1GSNL b p 15"]
+        },
+        "ishida-343": {
+          title: "石田流 3・4・3戦法",
+          players: "3・4・3戦法 ― 後手番の石田流。▲7六歩△3四歩▲2六歩△3五歩▲6八玉△4二飛▲4八銀△6二玉▲7八玉△7二玉▲5六歩△3二飛まで（12手目まで）。島朗九段が「島ノート」で紹介",
+          highlight: "3・4・3戦法は、△3五歩から△4二飛と四間に途中下車し、玉を7二に寄せてから△3二飛と三間に振り直す後手番の石田流です。一手損して先手に形を決めさせ、棒金にさせない狙いがあります。",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "△4二飛の直前（5手目）", ply: 5 },{ label: "△3二飛の直前（11手目）", ply: 11 },{ label: "△3二飛まで（12手目）", ply: 12 }],
+          realEnd: 12,
+          noteTitle: "この盤について",
+          note: "この盤は3・4・3戦法の組み手順12手までを再現したものです。Wikipedia「石田流」の3・4・3戦法の項（基本図1・基本図2）に沿い、全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/pppppp1pp/9/6p2/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/pppppp1pp/9/6p2/2P4P1/PP1PPPP1P/1B1K3R1/LNSG1GSNL w - 6","lnsgkgsnl/5r1b1/pppppp1pp/9/6p2/2P4P1/PP1PPPP1P/1B1K3R1/LNSG1GSNL b - 7","lnsgkgsnl/5r1b1/pppppp1pp/9/6p2/2P4P1/PP1PPPP1P/1B1K1S1R1/LNSG1G1NL w - 8","lnsg1gsnl/3k1r1b1/pppppp1pp/9/6p2/2P4P1/PP1PPPP1P/1B1K1S1R1/LNSG1G1NL b - 9","lnsg1gsnl/3k1r1b1/pppppp1pp/9/6p2/2P4P1/PP1PPPP1P/1BK2S1R1/LNSG1G1NL w - 10","lnsg1gsnl/2k2r1b1/pppppp1pp/9/6p2/2P4P1/PP1PPPP1P/1BK2S1R1/LNSG1G1NL b - 11","lnsg1gsnl/2k2r1b1/pppppp1pp/9/6p2/2P1P2P1/PP1P1PP1P/1BK2S1R1/LNSG1G1NL w - 12","lnsg1gsnl/2k3rb1/pppppp1pp/9/6p2/2P1P2P1/PP1P1PP1P/1BK2S1R1/LNSG1G1NL b - 13"]
         },
         "tokin": {
           title: "頭金 基本形",
