@@ -266,6 +266,18 @@
         <button class="tab" role="tab" id="tab-nakabisha-counter" data-game="nakabisha-counter" aria-selected="false">中飛車 居飛車側の対策：8六歩の飛車先突破と中飛車側の受け<small>28手</small></button>
         <button class="tab" role="tab" id="tab-nakabisha-gokigen" data-game="nakabisha-gokigen" aria-selected="false">中飛車 発展形：ゴキゲン中飛車との違い（角道を開けたまま5五歩）<small>26手</small></button>
         <button class="tab" role="tab" id="tab-furibisha-anaguma-main" data-game="furibisha-anaguma-main" aria-selected="false">振り飛車穴熊 基本形：四間飛車穴熊（玉1九・銀2八・金3九）<small>30手</small></button>
+        <button class="tab" role="tab" id="tab-onigoroshi-main" data-game="onigoroshi-main" aria-selected="false">鬼殺し 基本形：原始鬼殺しの出だしと5五角の両取り<small>11手</small></button>
+        <button class="tab" role="tab" id="tab-onigoroshi-attack74" data-game="onigoroshi-attack74" aria-selected="false">鬼殺し 攻め筋1：7八飛から7四歩の突破<small>14手</small></button>
+        <button class="tab" role="tab" id="tab-onigoroshi-counter" data-game="onigoroshi-counter" aria-selected="false">鬼殺し 居飛車側の対策：4手目6二銀と6四歩の桂頭攻め<small>10手</small></button>
+        <button class="tab" role="tab" id="tab-onigoroshi-shin" data-game="onigoroshi-shin" aria-selected="false">鬼殺し 新鬼殺し：基本型と8六歩への切り返し7四歩<small>13手</small></button>
+        <button class="tab" role="tab" id="tab-onigoroshi-shin62" data-game="onigoroshi-shin62" aria-selected="false">鬼殺し 新鬼殺しへの6二銀と、7四歩・5五角の攻め<small>13手</small></button>
+        <button class="tab" role="tab" id="tab-onigoroshi-mukai" data-game="onigoroshi-mukai" aria-selected="false">鬼殺し 鬼殺し向かい飛車：角交換から9六歩、7八飛・7七桂の変化<small>9手</small></button>
+        <button class="tab" role="tab" id="tab-hidarimino-main" data-game="hidarimino-main" aria-selected="false">左美濃 基本形：左美濃（8八玉型）の組み方<small>30手</small></button>
+        <button class="tab" role="tab" id="tab-hidarimino-attack75" data-game="hidarimino-attack75" aria-selected="false">左美濃 攻め筋1：7五歩の位取りと7六銀<small>30手</small></button>
+        <button class="tab" role="tab" id="tab-hidarimino-attack65" data-game="hidarimino-attack65" aria-selected="false">左美濃 攻め筋2：6五歩の中央突破と銀繰り上げ<small>34手</small></button>
+        <button class="tab" role="tab" id="tab-hidarimino-counter" data-game="hidarimino-counter" aria-selected="false">左美濃 相手の対策：9四歩の端の牽制・6五歩と左美濃側の反撃<small>28手</small></button>
+        <button class="tab" role="tab" id="tab-hidarimino-ginkan" data-game="hidarimino-ginkan" aria-selected="false">左美濃 発展形1：左銀冠への移行（6七金左・8七銀）<small>30手</small></button>
+        <button class="tab" role="tab" id="tab-hidarimino-tenshu" data-game="hidarimino-tenshu" aria-selected="false">左美濃 発展形2：天守閣美濃（8六歩・8七玉）<small>30手</small></button>
         <button class="tab" role="tab" id="tab-furibisha-anaguma-sode" data-game="furibisha-anaguma-sode" aria-selected="false">振り飛車穴熊 攻め筋1：袖飛車▲8八飛〜▲8六歩<small>32手</small></button>
         <button class="tab" role="tab" id="tab-furibisha-anaguma-center" data-game="furibisha-anaguma-center" aria-selected="false">振り飛車穴熊 攻め筋2：左銀の中央進出▲5六銀〜▲4五歩<small>36手</small></button>
         <button class="tab" role="tab" id="tab-furibisha-anaguma-hashi" data-game="furibisha-anaguma-hashi" aria-selected="false">振り飛車穴熊 対策と受け：居飛車の銀冠模様（△3二玉・△3三銀）<small>38手</small></button>
@@ -2007,6 +2019,150 @@
           noteTitle: "この盤について",
           note: "この盤は振り飛車穴熊 発展形：三間飛車穴熊（▲7八飛）の代表手順30手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月18日検証）。",
           sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/9/2PP5/PP2PPPPP/1BR6/LNSGKGSNL w - 6","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1p7/2PP5/PP2PPPPP/1BR6/LNSGKGSNL b - 7","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R6/LNSGKGSNL w - 8","lnsgk1snl/1r4gb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R6/LNSGKGSNL b - 9","lnsgk1snl/1r4gb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R2K3/LNSG1GSNL w - 10","lnsg2snl/1r3kgb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R2K3/LNSG1GSNL b - 11","lnsg2snl/1r3kgb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R3K2/LNSG1GSNL w - 12","lnsg1ksnl/1r4gb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R3K2/LNSG1GSNL b - 13","lnsg1ksnl/1r4gb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R4K1/LNSG1GSNL w - 14","lns2ksnl/1r2g1gb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R4K1/LNSG1GSNL b - 15","lns2ksnl/1r2g1gb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R4KL/LNSG1GSN1 w - 16","ln3ksnl/1r1sg1gb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R4KL/LNSG1GSN1 b - 17","ln3ksnl/1r1sg1gb1/p1pppp1pp/6p2/1p7/2PP5/PPB1PPPPP/2R5L/LNSG1GSNK w - 18","ln3ksnl/1r1sg1gb1/p1pp1p1pp/4p1p2/1p7/2PP5/PPB1PPPPP/2R5L/LNSG1GSNK b - 19","ln3ksnl/1r1sg1gb1/p1pp1p1pp/4p1p2/1p7/2PP5/PPB1PPPPP/2R4SL/LNSG1G1NK w - 20","ln3ksnl/1r2g1gb1/p1ppsp1pp/4p1p2/1p7/2PP5/PPB1PPPPP/2R4SL/LNSG1G1NK b - 21","ln3ksnl/1r2g1gb1/p1ppsp1pp/4p1p2/1p7/2PP5/PPB1PPPPP/2R4SL/LNSG2GNK w - 22","ln3ksnl/1r2g1gb1/p1pps2pp/4ppp2/1p7/2PP5/PPB1PPPPP/2R4SL/LNSG2GNK b - 23","ln3ksnl/1r2g1gb1/p1pps2pp/4ppp2/1p7/2PP5/PPB1PPPPP/2R1G2SL/LNS3GNK w - 24","ln3ksnl/1r2g2b1/p1ppsg1pp/4ppp2/1p7/2PP5/PPB1PPPPP/2R1G2SL/LNS3GNK b - 25","ln3ksnl/1r2g2b1/p1ppsg1pp/4ppp2/1p7/2PP4P/PPB1PPPP1/2R1G2SL/LNS3GNK w - 26","ln3ksnl/1r2g2b1/p1ppsg1p1/4ppp1p/1p7/2PP4P/PPB1PPPP1/2R1G2SL/LNS3GNK b - 27","ln3ksnl/1r2g2b1/p1ppsg1p1/4ppp1p/1p7/2PP1P2P/PPB1P1PP1/2R1G2SL/LNS3GNK w - 28","ln3ksnl/1r2g4/p1ppsgbp1/4ppp1p/1p7/2PP1P2P/PPB1P1PP1/2R1G2SL/LNS3GNK b - 29","ln3ksnl/1r2g4/p1ppsgbp1/4ppp1p/1p7/2PPPP2P/PPB3PP1/2R1G2SL/LNS3GNK w - 30","ln3ksnl/1r2g4/2ppsgbp1/p3ppp1p/1p7/2PPPP2P/PPB3PP1/2R1G2SL/LNS3GNK b - 31"]
+        },
+        "onigoroshi-main": {
+          title: "鬼殺し 基本形：原始鬼殺しの出だしと5五角の両取り",
+          players: "鬼殺し 基本形：原始鬼殺しの出だしと5五角の両取り ― 7六歩・7七桂・6五桂と桂を高跳びさせ、7五歩・2二角成・5五角と飛車と銀の両取りを狙う原始鬼殺しの基本手順例（11手目まで）",
+          highlight: "7六歩・7七桂・6五桂と桂を高跳びさせ、7五歩・2二角成・5五角と飛車と銀の両取りを狙う原始鬼殺しの基本手順例",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲7七桂の直前（3手目）", ply: 2 },{ label: "▲5五角の直前（11手目）", ply: 10 }],
+          realEnd: 11,
+          noteTitle: "この盤について",
+          note: "この盤は鬼殺し 基本形：原始鬼殺しの出だしと5五角の両取りの代表手順11手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PPNPPPPPP/1B5R1/L1SGKGSNL w - 4","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/9/2P6/PPNPPPPPP/1B5R1/L1SGKGSNL b - 5","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/3N5/2P6/PP1PPPPPP/1B5R1/L1SGKGSNL w - 6","ln1gkgsnl/1r1s3b1/p1pppp1pp/1p4p2/3N5/2P6/PP1PPPPPP/1B5R1/L1SGKGSNL b - 7","ln1gkgsnl/1r1s3b1/p1pppp1pp/1p4p2/2PN5/9/PP1PPPPPP/1B5R1/L1SGKGSNL w - 8","ln1gkgsnl/1r1s3b1/p1p1pp1pp/1p1p2p2/2PN5/9/PP1PPPPPP/1B5R1/L1SGKGSNL b - 9","ln1gkgsnl/1r1s3+B1/p1p1pp1pp/1p1p2p2/2PN5/9/PP1PPPPPP/7R1/L1SGKGSNL w B 10","ln1gkg1nl/1r1s3s1/p1p1pp1pp/1p1p2p2/2PN5/9/PP1PPPPPP/7R1/L1SGKGSNL b Bb 11","ln1gkg1nl/1r1s3s1/p1p1pp1pp/1p1p2p2/2PNB4/9/PP1PPPPPP/7R1/L1SGKGSNL w b 12"]
+        },
+        "onigoroshi-attack74": {
+          title: "鬼殺し 攻め筋1：7八飛から7四歩の突破",
+          players: "鬼殺し 攻め筋1：7八飛から7四歩の突破 ― 6五桂の前に7八飛と回り、7五歩・7四歩と7筋を突破して同飛・6四飛と飛車を進出させる仕掛け例（14手目まで）",
+          highlight: "6五桂の前に7八飛と回り、7五歩・7四歩と7筋を突破して同飛・6四飛と飛車を進出させる仕掛け例",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲7四歩の直前（11手目）", ply: 10 },{ label: "▲同飛の直前（13手目）", ply: 12 }],
+          realEnd: 14,
+          noteTitle: "この盤について",
+          note: "この盤は鬼殺し 攻め筋1：7八飛から7四歩の突破の代表手順14手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PPNPPPPPP/1B5R1/L1SGKGSNL w - 4","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/9/2P6/PPNPPPPPP/1B5R1/L1SGKGSNL b - 5","lnsgkgsnl/1r5b1/p1pppp1pp/1p4p2/9/2P6/PPNPPPPPP/1BR6/L1SGKGSNL w - 6","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1p7/2P6/PPNPPPPPP/1BR6/L1SGKGSNL b - 7","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1p1N5/2P6/PP1PPPPPP/1BR6/L1SGKGSNL w - 8","lns1kgsnl/1r1g3b1/p1pppp1pp/6p2/1p1N5/2P6/PP1PPPPPP/1BR6/L1SGKGSNL b - 9","lns1kgsnl/1r1g3b1/p1pppp1pp/6p2/1pPN5/9/PP1PPPPPP/1BR6/L1SGKGSNL w - 10","lns1kgsnl/1r1g3b1/p1p1pp1pp/3p2p2/1pPN5/9/PP1PPPPPP/1BR6/L1SGKGSNL b - 11","lns1kgsnl/1r1g3b1/p1p1pp1pp/2Pp2p2/1p1N5/9/PP1PPPPPP/1BR6/L1SGKGSNL w - 12","lns1kgsnl/1r1g3b1/p3pp1pp/2pp2p2/1p1N5/9/PP1PPPPPP/1BR6/L1SGKGSNL b p 13","lns1kgsnl/1r1g3b1/p3pp1pp/2Rp2p2/1p1N5/9/PP1PPPPPP/1B7/L1SGKGSNL w Pp 14","lns1kgsnl/1r1g3b1/p1p1pp1pp/2Rp2p2/1p1N5/9/PP1PPPPPP/1B7/L1SGKGSNL b P 15"]
+        },
+        "onigoroshi-counter": {
+          title: "鬼殺し 居飛車側の対策：4手目6二銀と6四歩の桂頭攻め",
+          players: "鬼殺し 居飛車側の対策：4手目6二銀と6四歩の桂頭攻め ― 後手が4手目に6二銀と受け、6五桂に6四歩と桂頭を攻める対策例。先手は7八飛・7五歩と早石田含みに構える（10手目まで）",
+          highlight: "後手が4手目に6二銀と受け、6五桂に6四歩と桂頭を攻める対策例。先手は7八飛・7五歩と早石田含みに構える",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "△6二銀の直前（4手目）", ply: 3 },{ label: "▲6五桂の直前（9手目）", ply: 8 }],
+          realEnd: 10,
+          noteTitle: "この盤について",
+          note: "この盤は鬼殺し 居飛車側の対策：4手目6二銀と6四歩の桂頭攻めの代表手順10手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PPNPPPPPP/1B5R1/L1SGKGSNL w - 4","ln1gkgsnl/1r1s3b1/pppppp1pp/6p2/9/2P6/PPNPPPPPP/1B5R1/L1SGKGSNL b - 5","ln1gkgsnl/1r1s3b1/pppppp1pp/6p2/9/2P6/PPNPPPPPP/1BR6/L1SGKGSNL w - 6","ln1gkgsnl/1r1s3b1/p1pppp1pp/1p4p2/9/2P6/PPNPPPPPP/1BR6/L1SGKGSNL b - 7","ln1gkgsnl/1r1s3b1/p1pppp1pp/1p4p2/2P6/9/PPNPPPPPP/1BR6/L1SGKGSNL w - 8","ln1gkgsnl/1r1s3b1/p1pppp1pp/6p2/1pP6/9/PPNPPPPPP/1BR6/L1SGKGSNL b - 9","ln1gkgsnl/1r1s3b1/p1pppp1pp/6p2/1pPN5/9/PP1PPPPPP/1BR6/L1SGKGSNL w - 10","ln1gkgsnl/1r1s3b1/p1p1pp1pp/3p2p2/1pPN5/9/PP1PPPPPP/1BR6/L1SGKGSNL b - 11"]
+        },
+        "onigoroshi-shin": {
+          title: "鬼殺し 新鬼殺し：基本型と8六歩への切り返し7四歩",
+          players: "鬼殺し 新鬼殺し：基本型と8六歩への切り返し7四歩 ― 7五歩・7七角・7八飛と組み、角交換を同桂と取った基本型から、8六歩・8七角の打ち込みに7四歩と切り返す手順例（13手目まで）",
+          highlight: "7五歩・7七角・7八飛と組み、角交換を同桂と取った基本型から、8六歩・8七角の打ち込みに7四歩と切り返す手順例",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲同桂の直前（9手目）", ply: 8 },{ label: "▲7四歩の直前（13手目）", ply: 12 }],
+          realEnd: 13,
+          noteTitle: "この盤について",
+          note: "この盤は鬼殺し 新鬼殺し：基本型と8六歩への切り返し7四歩の代表手順13手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/p1ppppppp/1p7/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/p1ppppppp/1p7/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/p1ppppppp/9/1pP6/9/PP1PPPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/p1ppppppp/9/1pP6/9/PPBPPPPPP/7R1/LNSGKGSNL w - 6","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PPBPPPPPP/7R1/LNSGKGSNL b - 7","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PPBPPPPPP/2R6/LNSGKGSNL w - 8","lnsgkgsnl/1r7/p1pppp1pp/6p2/1pP6/9/PP+bPPPPPP/2R6/LNSGKGSNL b b 9","lnsgkgsnl/1r7/p1pppp1pp/6p2/1pP6/9/PPNPPPPPP/2R6/L1SGKGSNL w Bb 10","lnsgkgsnl/1r7/p1pppp1pp/6p2/2P6/1p7/PPNPPPPPP/2R6/L1SGKGSNL b Bb 11","lnsgkgsnl/1r7/p1pppp1pp/6p2/2P6/1P7/P1NPPPPPP/2R6/L1SGKGSNL w BPb 12","lnsgkgsnl/1r7/p1pppp1pp/6p2/2P6/1P7/PbNPPPPPP/2R6/L1SGKGSNL b BP 13","lnsgkgsnl/1r7/p1pppp1pp/2P3p2/9/1P7/PbNPPPPPP/2R6/L1SGKGSNL w BP 14"]
+        },
+        "onigoroshi-shin62": {
+          title: "鬼殺し 新鬼殺しへの6二銀と、7四歩・5五角の攻め",
+          players: "鬼殺し 新鬼殺しへの6二銀と、7四歩・5五角の攻め ― 後手が6二銀と無難に受けた場合に、7四歩と突いて同歩に5五角と打つ鬼殺しらしい攻めの手順例（13手目まで）",
+          highlight: "後手が6二銀と無難に受けた場合に、7四歩と突いて同歩に5五角と打つ鬼殺しらしい攻めの手順例",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲7四歩の直前（11手目）", ply: 10 },{ label: "▲5五角の直前（13手目）", ply: 12 }],
+          realEnd: 13,
+          noteTitle: "この盤について",
+          note: "この盤は鬼殺し 新鬼殺しへの6二銀と、7四歩・5五角の攻めの代表手順13手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/p1ppppppp/1p7/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/p1ppppppp/1p7/2P6/9/PP1PPPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r5b1/p1ppppppp/9/1pP6/9/PP1PPPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r5b1/p1ppppppp/9/1pP6/9/PPBPPPPPP/7R1/LNSGKGSNL w - 6","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PPBPPPPPP/7R1/LNSGKGSNL b - 7","lnsgkgsnl/1r5b1/p1pppp1pp/6p2/1pP6/9/PPBPPPPPP/2R6/LNSGKGSNL w - 8","lnsgkgsnl/1r7/p1pppp1pp/6p2/1pP6/9/PP+bPPPPPP/2R6/LNSGKGSNL b b 9","lnsgkgsnl/1r7/p1pppp1pp/6p2/1pP6/9/PPNPPPPPP/2R6/L1SGKGSNL w Bb 10","ln1gkgsnl/1r1s5/p1pppp1pp/6p2/1pP6/9/PPNPPPPPP/2R6/L1SGKGSNL b Bb 11","ln1gkgsnl/1r1s5/p1pppp1pp/2P3p2/1p7/9/PPNPPPPPP/2R6/L1SGKGSNL w Bb 12","ln1gkgsnl/1r1s5/p2ppp1pp/2p3p2/1p7/9/PPNPPPPPP/2R6/L1SGKGSNL b Bbp 13","ln1gkgsnl/1r1s5/p2ppp1pp/2p3p2/1p2B4/9/PPNPPPPPP/2R6/L1SGKGSNL w bp 14"]
+        },
+        "onigoroshi-mukai": {
+          title: "鬼殺し 鬼殺し向かい飛車：角交換から9六歩、7八飛・7七桂の変化",
+          players: "鬼殺し 鬼殺し向かい飛車：角交換から9六歩、7八飛・7七桂の変化 ― 角道を止めず向かい飛車に振り、7手目の角交換・同桂に9六歩と玉側の端歩を突く手順例（9手目まで）",
+          highlight: "角道を止めず向かい飛車に振り、7手目の角交換・同桂に9六歩と玉側の端歩を突く手順例",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲3三角成の直前（7手目）", ply: 6 },{ label: "▲9六歩の直前（9手目）", ply: 8 }],
+          realEnd: 9,
+          noteTitle: "この盤について",
+          note: "この盤は鬼殺し 鬼殺し向かい飛車：角交換から9六歩、7八飛・7七桂の変化の代表手順9手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r7/ppppppbpp/6p2/9/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/1r7/ppppppbpp/6p2/7P1/2P6/PP1PPPP1P/1B5R1/LNSGKGSNL w - 6","lnsgkgsnl/7r1/ppppppbpp/6p2/7P1/2P6/PP1PPPP1P/1B5R1/LNSGKGSNL b - 7","lnsgkgsnl/7r1/pppppp+Bpp/6p2/7P1/2P6/PP1PPPP1P/7R1/LNSGKGSNL w B 8","lnsgkgs1l/7r1/ppppppnpp/6p2/7P1/2P6/PP1PPPP1P/7R1/LNSGKGSNL b Bb 9","lnsgkgs1l/7r1/ppppppnpp/6p2/7P1/P1P6/1P1PPPP1P/7R1/LNSGKGSNL w Bb 10"]
+        },
+        "hidarimino-main": {
+          title: "左美濃 基本形：左美濃（8八玉型）の組み方",
+          players: "左美濃 基本形：左美濃（8八玉型）の組み方 ― 対四間飛車で7六歩・6六歩で角道を止め、5八金右・7七角と進め、玉を6八玉7八玉8八玉と運んで7八銀で完成させる左美濃の駒組み例（30手目まで）",
+          highlight: "対四間飛車で7六歩・6六歩で角道を止め、5八金右・7七角と進め、玉を6八玉7八玉8八玉と運んで7八銀で完成させる左美濃の駒組み例",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲8八玉の直前（13手目）", ply: 12 },{ label: "▲7八銀の直前（15手目）", ply: 14 }],
+          realEnd: 30,
+          noteTitle: "この盤について",
+          note: "この盤は左美濃 基本形：左美濃（8八玉型）の組み方の代表手順30手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL w - 6","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL b - 7","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL w - 8","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL b - 9","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL w - 10","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL b - 11","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL w - 12","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL b - 13","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL w - 14","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL b - 15","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL w - 16","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL b - 17","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/2PP1P3/PPB1P1PPP/1KS1G2R1/LN1G2SNL w - 18","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/2PP1P3/PPB1P1PPP/1KS1G2R1/LN1G2SNL b - 19","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/2PP1PP2/PPB1P2PP/1KS1G2R1/LN1G2SNL w - 20","ln1g3nl/1ks1grsb1/pppp3pp/4ppp2/9/2PP1PP2/PPB1P2PP/1KS1G2R1/LN1G2SNL b - 21","ln1g3nl/1ks1grsb1/pppp3pp/4ppp2/9/2PP1PP2/PPB1P2PP/1KS1G1SR1/LN1G3NL w - 22","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/9/2PP1PP2/PPB1P2PP/1KS1G1SR1/LN1G3NL b - 23","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/9/2PP1PP2/PPB1P1SPP/1KS1G2R1/LN1G3NL w - 24","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/9/2PP1PP2/PPB1P1SPP/1KS1G2R1/LN1G3NL b - 25","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/9/2PP1PPP1/PPB1P1S1P/1KS1G2R1/LN1G3NL w - 26","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/9/2PP1PPP1/PPB1P1S1P/1KS1G2R1/LN1G3NL b - 27","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/7P1/2PP1PP2/PPB1P1S1P/1KS1G2R1/LN1G3NL w - 28","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/7P1/2PP1PP2/PPB1P1S1P/1KS1G2R1/LN1G3NL b - 29","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/7P1/2PP1PP1P/PPB1P1S2/1KS1G2R1/LN1G3NL w - 30","ln1g3nl/1ks1gr3/2pp1sbp1/pp2ppp1p/7P1/2PP1PP1P/PPB1P1S2/1KS1G2R1/LN1G3NL b - 31"]
+        },
+        "hidarimino-attack75": {
+          title: "左美濃 攻め筋1：7五歩の位取りと7六銀",
+          players: "左美濃 攻め筋1：7五歩の位取りと7六銀 ― 7五歩の位取りを8七銀・7六銀で守る形（30手目まで）",
+          highlight: "7五歩の位取りを8七銀・7六銀で守る形",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲7五歩の直前（21手目）", ply: 20 },{ label: "▲7六銀の直前（27手目）", ply: 26 }],
+          realEnd: 30,
+          noteTitle: "この盤について",
+          note: "この盤は左美濃 攻め筋1：7五歩の位取りと7六銀の代表手順30手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL w - 6","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL b - 7","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL w - 8","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL b - 9","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL w - 10","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL b - 11","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL w - 12","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL b - 13","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL w - 14","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL b - 15","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL w - 16","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL b - 17","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/2PP5/PPB1PPPPP/1KSGG2R1/LN4SNL w - 18","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/2PP5/PPB1PPPPP/1KSGG2R1/LN4SNL b - 19","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/2PP5/PPBGPPPPP/1KS1G2R1/LN4SNL w - 20","ln1g3nl/1ks1gr1b1/ppppps1pp/5pp2/9/2PP5/PPBGPPPPP/1KS1G2R1/LN4SNL b - 21","ln1g3nl/1ks1gr1b1/ppppps1pp/5pp2/2P6/3P5/PPBGPPPPP/1KS1G2R1/LN4SNL w - 22","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/2P6/3P5/PPBGPPPPP/1KS1G2R1/LN4SNL b - 23","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/2P6/1P1P5/P1BGPPPPP/1KS1G2R1/LN4SNL w - 24","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/2P6/1P1P5/P1BGPPPPP/1KS1G2R1/LN4SNL b - 25","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/2P6/1P1P5/PSBGPPPPP/1K2G2R1/LN4SNL w - 26","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/2P6/1P1P5/PSBGPPPPP/1K2G2R1/LN4SNL b - 27","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/2P6/1PSP5/P1BGPPPPP/1K2G2R1/LN4SNL w - 28","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/2P6/1PSP5/P1BGPPPPP/1K2G2R1/LN4SNL b - 29","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/2P6/1PSP1P3/P1BGP1PPP/1K2G2R1/LN4SNL w - 30","ln1g3nl/1ks1gr3/2pp1sbp1/pp2ppp1p/2P6/1PSP1P3/P1BGP1PPP/1K2G2R1/LN4SNL b - 31"]
+        },
+        "hidarimino-attack65": {
+          title: "左美濃 攻め筋2：6五歩の中央突破と銀繰り上げ",
+          players: "左美濃 攻め筋2：6五歩の中央突破と銀繰り上げ ― 6八金左6七金左と厚くして6五歩と中央の位を取り、4七銀5六銀と銀を中央へ繰り上げる攻め筋例（34手目まで）",
+          highlight: "6八金左6七金左と厚くして6五歩と中央の位を取り、4七銀5六銀と銀を中央へ繰り上げる攻め筋例",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲6五歩の直前（21手目）", ply: 20 },{ label: "▲5六銀の直前（31手目）", ply: 30 }],
+          realEnd: 34,
+          noteTitle: "この盤について",
+          note: "この盤は左美濃 攻め筋2：6五歩の中央突破と銀繰り上げの代表手順34手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL w - 6","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL b - 7","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL w - 8","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL b - 9","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL w - 10","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL b - 11","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL w - 12","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL b - 13","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL w - 14","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL b - 15","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL w - 16","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL b - 17","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/2PP5/PPB1PPPPP/1KSGG2R1/LN4SNL w - 18","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/2PP5/PPB1PPPPP/1KSGG2R1/LN4SNL b - 19","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/2PP5/PPBGPPPPP/1KS1G2R1/LN4SNL w - 20","ln1g3nl/1ks1gr1b1/ppppps1pp/5pp2/9/2PP5/PPBGPPPPP/1KS1G2R1/LN4SNL b - 21","ln1g3nl/1ks1gr1b1/ppppps1pp/5pp2/3P5/2P6/PPBGPPPPP/1KS1G2R1/LN4SNL w - 22","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/3P5/2P6/PPBGPPPPP/1KS1G2R1/LN4SNL b - 23","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/3P5/2P2P3/PPBGP1PPP/1KS1G2R1/LN4SNL w - 24","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/3P5/2P2P3/PPBGP1PPP/1KS1G2R1/LN4SNL b - 25","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/3P5/2P2PP2/PPBGP2PP/1KS1G2R1/LN4SNL w - 26","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/3P5/2P2PP2/PPBGP2PP/1KS1G2R1/LN4SNL b - 27","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/3P5/2P2PP2/PPBGP2PP/1KS1G1SR1/LN5NL w - 28","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/3P5/2P2PP2/PPBGP2PP/1KS1G1SR1/LN5NL b - 29","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/3P5/2P2PP2/PPBGPS1PP/1KS1G2R1/LN5NL w - 30","ln1g3nl/1ks1gr3/2pp1sbp1/pp2ppp1p/3P5/2P2PP2/PPBGPS1PP/1KS1G2R1/LN5NL b - 31","ln1g3nl/1ks1gr3/2pp1sbp1/pp2ppp1p/3P5/2P1SPP2/PPBGP2PP/1KS1G2R1/LN5NL w - 32","ln1g3nl/1ks1gr3/3p1sbp1/ppp1ppp1p/3P5/2P1SPP2/PPBGP2PP/1KS1G2R1/LN5NL b - 33","ln1g3nl/1ks1gr3/3p1sbp1/ppp1ppp1p/3P5/2P1SPPP1/PPBGP3P/1KS1G2R1/LN5NL w - 34","ln1g3nl/1ks1gr3/3p1sbp1/ppp1ppp2/3P4p/2P1SPPP1/PPBGP3P/1KS1G2R1/LN5NL b - 35"]
+        },
+        "hidarimino-counter": {
+          title: "左美濃 相手の対策：9四歩の端の牽制・6五歩と左美濃側の反撃",
+          players: "左美濃 相手の対策：9四歩の端の牽制・6五歩と左美濃側の反撃 ― 9四歩の端の牽制と6五歩、3三角成の反撃（28手目まで）",
+          highlight: "9四歩の端の牽制と6五歩、3三角成の反撃",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "△6五歩の直前（22手目）", ply: 21 },{ label: "▲3三角成の直前（25手目）", ply: 24 }],
+          realEnd: 28,
+          noteTitle: "この盤について",
+          note: "この盤は左美濃 相手の対策：9四歩の端の牽制・6五歩と左美濃側の反撃の代表手順28手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL w - 6","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL b - 7","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL w - 8","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL b - 9","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL w - 10","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL b - 11","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL w - 12","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL b - 13","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL w - 14","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL b - 15","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL w - 16","ln1g2snl/1ks1gr1b1/1ppppp1pp/p5p2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL b - 17","ln1g2snl/1ks1gr1b1/1ppppp1pp/p5p2/9/P1PP5/1PB1PPPPP/1KS1G2R1/LN1G2SNL w - 18","ln1g2snl/1ks1gr1b1/1p1ppp1pp/p1p3p2/9/P1PP5/1PB1PPPPP/1KS1G2R1/LN1G2SNL b - 19","ln1g2snl/1ks1gr1b1/1p1ppp1pp/p1p3p2/9/P1PP1P3/1PB1P1PPP/1KS1G2R1/LN1G2SNL w - 20","ln1g2snl/1ks1gr1b1/1p2pp1pp/p1pp2p2/9/P1PP1P3/1PB1P1PPP/1KS1G2R1/LN1G2SNL b - 21","ln1g2snl/1ks1gr1b1/1p2pp1pp/p1pp2p2/9/P1PP1PP2/1PB1P2PP/1KS1G2R1/LN1G2SNL w - 22","ln1g2snl/1ks1gr1b1/1p2pp1pp/p1p3p2/3p5/P1PP1PP2/1PB1P2PP/1KS1G2R1/LN1G2SNL b - 23","ln1g2snl/1ks1gr1b1/1p2pp1pp/p1p3p2/3P5/P1P2PP2/1PB1P2PP/1KS1G2R1/LN1G2SNL w P 24","ln1g2snl/1ks1gr3/1p2ppbpp/p1p3p2/3P5/P1P2PP2/1PB1P2PP/1KS1G2R1/LN1G2SNL b P 25","ln1g2snl/1ks1gr3/1p2pp+Bpp/p1p3p2/3P5/P1P2PP2/1P2P2PP/1KS1G2R1/LN1G2SNL w BP 26","ln1g2s1l/1ks1gr3/1p2ppnpp/p1p3p2/3P5/P1P2PP2/1P2P2PP/1KS1G2R1/LN1G2SNL b BPb 27","ln1g2s1l/1ks1gr3/1p2ppnpp/p1p3p2/3P5/P1P2PP2/1P2P2PP/1KS1G1SR1/LN1G3NL w BPb 28","ln1g2s1l/1ks1gr3/1p3pnpp/p1p1p1p2/3P5/P1P2PP2/1P2P2PP/1KS1G1SR1/LN1G3NL b BPb 29"]
+        },
+        "hidarimino-ginkan": {
+          title: "左美濃 発展形1：左銀冠への移行（6七金左・8七銀）",
+          players: "左美濃 発展形1：左銀冠への移行（6七金左・8七銀） ― 左美濃から8六歩と端を突き、6八金左6七金左と金を進め、8七銀と銀を玉頭へ繰り上げて左銀冠に進める発展例（30手目まで）",
+          highlight: "左美濃から8六歩と端を突き、6八金左6七金左と金を進め、8七銀と銀を玉頭へ繰り上げて左銀冠に進める発展例",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲6七金左の直前（21手目）", ply: 20 },{ label: "▲8七銀の直前（23手目）", ply: 22 }],
+          realEnd: 30,
+          noteTitle: "この盤について",
+          note: "この盤は左美濃 発展形1：左銀冠への移行（6七金左・8七銀）の代表手順30手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL w - 6","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B2G2R1/LNSGK1SNL b - 7","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL w - 8","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/4G2R1/LNSGK1SNL b - 9","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL w - 10","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/3KG2R1/LNSG2SNL b - 11","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL w - 12","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/2K1G2R1/LNSG2SNL b - 13","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL w - 14","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1K2G2R1/LNSG2SNL b - 15","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL w - 16","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/2PP5/PPB1PPPPP/1KS1G2R1/LN1G2SNL b - 17","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/1PPP5/P1B1PPPPP/1KS1G2R1/LN1G2SNL w - 18","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/1PPP5/P1B1PPPPP/1KS1G2R1/LN1G2SNL b - 19","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/1PPP5/P1B1PPPPP/1KSGG2R1/LN4SNL w - 20","ln1g3nl/1ks1gr1b1/ppppps1pp/5pp2/9/1PPP5/P1B1PPPPP/1KSGG2R1/LN4SNL b - 21","ln1g3nl/1ks1gr1b1/ppppps1pp/5pp2/9/1PPP5/P1BGPPPPP/1KS1G2R1/LN4SNL w - 22","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/9/1PPP5/P1BGPPPPP/1KS1G2R1/LN4SNL b - 23","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/9/1PPP5/PSBGPPPPP/1K2G2R1/LN4SNL w - 24","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/9/1PPP5/PSBGPPPPP/1K2G2R1/LN4SNL b - 25","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/9/1PPP1P3/PSBGP1PPP/1K2G2R1/LN4SNL w - 26","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/9/1PPP1P3/PSBGP1PPP/1K2G2R1/LN4SNL b - 27","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/9/1PPP1PP2/PSBGP2PP/1K2G2R1/LN4SNL w - 28","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/9/1PPP1PP2/PSBGP2PP/1K2G2R1/LN4SNL b - 29","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/9/1PPP1PP2/PSBGP2PP/1K2G1SR1/LN5NL w - 30","ln1g3nl/1ks1gr3/2pp1sbp1/pp2ppp1p/9/1PPP1PP2/PSBGP2PP/1K2G1SR1/LN5NL b - 31"]
+        },
+        "hidarimino-tenshu": {
+          title: "左美濃 発展形2：天守閣美濃（8六歩・8七玉）",
+          players: "左美濃 発展形2：天守閣美濃（8六歩・8七玉） ― 6六歩で角道を止め、8六歩を突いて8七玉と角筋を避けて構え、7八銀で天守閣美濃に組む発展例（30手目まで）",
+          highlight: "6六歩で角道を止め、8六歩を突いて8七玉と角筋を避けて構え、7八銀で天守閣美濃に組む発展例",
+          article: "https://note.com/shogi_memo",
+          startAt: "end",
+          jumps: [{ label: "▲8七玉の直前（13手目）", ply: 12 },{ label: "▲7八銀の直前（15手目）", ply: 14 }],
+          realEnd: 30,
+          noteTitle: "この盤について",
+          note: "この盤は左美濃 発展形2：天守閣美濃（8六歩・8七玉）の代表手順30手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月19日検証）。",
+          sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/2PP5/PP2PPPPP/1B5R1/LNSGKGSNL b - 5","lnsgkgsnl/5r1b1/pppppp1pp/6p2/9/1PPP5/P3PPPPP/1B5R1/LNSGKGSNL w - 6","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/1PPP5/P3PPPPP/1B5R1/LNSGKGSNL b - 7","lnsg1gsnl/3k1r1b1/pppppp1pp/6p2/9/1PPP5/P3PPPPP/1B2G2R1/LNSGK1SNL w - 8","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/1PPP5/P3PPPPP/1B2G2R1/LNSGK1SNL b - 9","lnsg1gsnl/2k2r1b1/pppppp1pp/6p2/9/1PPP5/P3PPPPP/1B1KG2R1/LNSG2SNL w - 10","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/1PPP5/P3PPPPP/1B1KG2R1/LNSG2SNL b - 11","lnsg1gsnl/1k3r1b1/pppppp1pp/6p2/9/1PPP5/P3PPPPP/1BK1G2R1/LNSG2SNL w - 12","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/1PPP5/P3PPPPP/1BK1G2R1/LNSG2SNL b - 13","ln1g1gsnl/1ks2r1b1/pppppp1pp/6p2/9/1PPP5/PK2PPPPP/1B2G2R1/LNSG2SNL w - 14","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/1PPP5/PK2PPPPP/1B2G2R1/LNSG2SNL b - 15","ln1g2snl/1ks1gr1b1/pppppp1pp/6p2/9/1PPP5/PK2PPPPP/1BS1G2R1/LN1G2SNL w - 16","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/1PPP5/PK2PPPPP/1BS1G2R1/LN1G2SNL b - 17","ln1g2snl/1ks1gr1b1/ppppp2pp/5pp2/9/1PPP1P3/PK2P1PPP/1BS1G2R1/LN1G2SNL w - 18","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/1PPP1P3/PK2P1PPP/1BS1G2R1/LN1G2SNL b - 19","ln1g3nl/1ks1grsb1/ppppp2pp/5pp2/9/1PPP1PP2/PK2P2PP/1BS1G2R1/LN1G2SNL w - 20","ln1g3nl/1ks1grsb1/pppp3pp/4ppp2/9/1PPP1PP2/PK2P2PP/1BS1G2R1/LN1G2SNL b - 21","ln1g3nl/1ks1grsb1/pppp3pp/4ppp2/9/1PPP1PP2/PK2P2PP/1BS1G1SR1/LN1G3NL w - 22","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/9/1PPP1PP2/PK2P2PP/1BS1G1SR1/LN1G3NL b - 23","ln1g3nl/1ks1gr1b1/pppp1s1pp/4ppp2/9/1PPP1PP2/PK2P1SPP/1BS1G2R1/LN1G3NL w - 24","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/9/1PPP1PP2/PK2P1SPP/1BS1G2R1/LN1G3NL b - 25","ln1g3nl/1ks1gr1b1/pppp1s1p1/4ppp1p/9/1PPP1PPP1/PK2P1S1P/1BS1G2R1/LN1G3NL w - 26","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/9/1PPP1PPP1/PK2P1S1P/1BS1G2R1/LN1G3NL b - 27","ln1g3nl/1ks1gr1b1/1ppp1s1p1/p3ppp1p/7P1/1PPP1PP2/PK2P1S1P/1BS1G2R1/LN1G3NL w - 28","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/7P1/1PPP1PP2/PK2P1S1P/1BS1G2R1/LN1G3NL b - 29","ln1g3nl/1ks1gr3/1ppp1sbp1/p3ppp1p/7P1/1PPP1PP1P/PK2P1S2/1BS1G2R1/LN1G3NL w - 30","ln1g3nl/1ks1gr3/2pp1sbp1/pp2ppp1p/7P1/1PPP1PP1P/PK2P1S2/1BS1G2R1/LN1G3NL b - 31"]
         },
         "tokin": {
           title: "頭金 基本形",
