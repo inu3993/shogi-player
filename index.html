@@ -274,8 +274,8 @@
         <button class="tab" role="tab" id="tab-genshi-counter" data-game="genshi-counter" aria-selected="false">原始中飛車 相手の対策：後手の原始中飛車に継ぎ歩の反撃<small>27手</small></button>
         <button class="tab" role="tab" id="tab-genshi-uke58" data-game="genshi-uke58" aria-selected="false">原始中飛車 受けの対応：備えが薄いときは5八金右と受ける<small>27手</small></button>
         <button class="tab" role="tab" id="tab-genshi-aichuhi" data-game="genshi-aichuhi" aria-selected="false">原始中飛車 発展形：相中飛車、5筋の位を争う<small>22手</small></button>
-        <button class="tab" role="tab" id="tab-dm-main" data-game="dm-main" aria-selected="false">ダイレクト向かい飛車 基本形：角交換から2二飛、玉を3二へ囲う<small>21手</small></button>
-        <button class="tab" role="tab" id="tab-dm-attack24" data-game="dm-attack24" aria-selected="false">ダイレクト向かい飛車 攻め筋1：2四歩から同飛、2筋を突破する<small>26手</small></button>
+        <button class="tab" role="tab" id="tab-dm-main" data-game="dm-main" aria-selected="false">ダイレクト向かい飛車 基本形：角交換から2二飛、玉を8二へ囲う<small>21手</small></button>
+        <button class="tab" role="tab" id="tab-dm-attack24" data-game="dm-attack24" aria-selected="false">ダイレクト向かい飛車 攻め筋1：2四歩から同銀、2筋に圧力をかける<small>26手</small></button>
         <button class="tab" role="tab" id="tab-dm-hashiseme" data-game="dm-hashiseme" aria-selected="false">ダイレクト向かい飛車 攻め筋2：9四歩と9五歩、端から攻める<small>32手</small></button>
         <button class="tab" role="tab" id="tab-dm-65kaku" data-game="dm-65kaku" aria-selected="false">ダイレクト向かい飛車 相手の対策：6五角に7四角と切り返す<small>13手</small></button>
         <button class="tab" role="tab" id="tab-dm-tonari" data-game="dm-tonari" aria-selected="false">ダイレクト向かい飛車 発展形：都成式、9四歩から2二銀と2二飛<small>20手</small></button>
@@ -2550,8 +2550,8 @@
         },
         "genshi-aichuhi": {
           title: "原始中飛車 発展形：相中飛車、5筋の位を争う",
-          players: "原始中飛車 発展形：相中飛車、5筋の位を争う ― 後手も5二飛と中飛車に振る相中飛車で、5五歩と位を取り、5四歩に同歩・同銀と中央でぶつかる手順例（22手目まで）",
-          highlight: "後手も5二飛と中飛車に振る相中飛車で、5五歩と位を取り、5四歩に同歩・同銀と中央でぶつかる手順例",
+          players: "原始中飛車 発展形：相中飛車、5筋の位を争う ― 後手も5二飛と中飛車に振る相中飛車で、5五歩と突いて同歩・同銀・同銀と銀を交換し、5四歩打に5四飛と取られる手順例（22手目まで）",
+          highlight: "後手も5二飛と中飛車に振る相中飛車で、5五歩と突いて同歩・同銀・同銀と銀を交換し、5四歩打に5四飛と取られる手順例",
           article: "https://note.com/shogi_memo",
           startAt: "end",
           jumps: [{ label: "▲5五歩の直前（17手目）", ply: 16 },{ label: "▲5四歩打の直前（21手目）", ply: 20 }],
@@ -2561,27 +2561,27 @@
           sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/4P4/PPPP1PPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppp1pppp/4p4/9/4P4/PPPP1PPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppp1pppp/4p4/9/4P4/PPPP1PPPP/1B2R4/LNSGKGSNL w - 4","lnsgkgsnl/4r2b1/pppp1pppp/4p4/9/4P4/PPPP1PPPP/1B2R4/LNSGKGSNL b - 5","lnsgkgsnl/4r2b1/pppp1pppp/4p4/9/4P4/PPPP1PPPP/1B2RS3/LNSGKG1NL w - 6","lnsgkg1nl/4rs1b1/pppp1pppp/4p4/9/4P4/PPPP1PPPP/1B2RS3/LNSGKG1NL b - 7","lnsgkg1nl/4rs1b1/pppp1pppp/4p4/9/4P4/PPPPSPPPP/1B2R4/LNSGKG1NL w - 8","lnsgkg1nl/4r2b1/ppppspppp/4p4/9/4P4/PPPPSPPPP/1B2R4/LNSGKG1NL b - 9","lnsgkg1nl/4r2b1/ppppspppp/4p4/9/3SP4/PPPP1PPPP/1B2R4/LNSGKG1NL w - 10","lnsgkg1nl/4r2b1/pppp1pppp/4ps3/9/3SP4/PPPP1PPPP/1B2R4/LNSGKG1NL b - 11","lnsgkg1nl/4r2b1/pppp1pppp/4ps3/9/3SP4/PPPP1PPPP/1BG1R4/LNS1KG1NL w - 12","lnsg1g1nl/3kr2b1/pppp1pppp/4ps3/9/3SP4/PPPP1PPPP/1BG1R4/LNS1KG1NL b - 13","lnsg1g1nl/3kr2b1/pppp1pppp/4ps3/9/3SP4/PPPP1PPPP/1BG1RK3/LNS2G1NL w - 14","lnsg1g1nl/2k1r2b1/pppp1pppp/4ps3/9/3SP4/PPPP1PPPP/1BG1RK3/LNS2G1NL b - 15","lnsg1g1nl/2k1r2b1/pppp1pppp/4ps3/9/3SP4/PPPP1PPPP/1BG1R1K2/LNS2G1NL w - 16","lnsg1g1nl/2k1r2b1/p1pp1pppp/1p2ps3/9/3SP4/PPPP1PPPP/1BG1R1K2/LNS2G1NL b - 17","lnsg1g1nl/2k1r2b1/p1pp1pppp/1p2ps3/4P4/3S5/PPPP1PPPP/1BG1R1K2/LNS2G1NL w - 18","lnsg1g1nl/2k1r2b1/p1pp1pppp/1p3s3/4p4/3S5/PPPP1PPPP/1BG1R1K2/LNS2G1NL b p 19","lnsg1g1nl/2k1r2b1/p1pp1pppp/1p3s3/4S4/9/PPPP1PPPP/1BG1R1K2/LNS2G1NL w Pp 20","lnsg1g1nl/2k1r2b1/p1pp1pppp/1p7/4s4/9/PPPP1PPPP/1BG1R1K2/LNS2G1NL b Psp 21","lnsg1g1nl/2k1r2b1/p1pp1pppp/1p2P4/4s4/9/PPPP1PPPP/1BG1R1K2/LNS2G1NL w sp 22","lnsg1g1nl/2k4b1/p1pp1pppp/1p2r4/4s4/9/PPPP1PPPP/1BG1R1K2/LNS2G1NL b s2p 23"]
         },
         "dm-main": {
-          title: "ダイレクト向かい飛車 基本形：角交換から2二飛、玉を3二へ囲う",
-          players: "ダイレクト向かい飛車 基本形：角交換から2二飛、玉を3二へ囲う ― 角交換を辞さず飛車を4筋へ途中下車せず2二へ振り、玉を4二・3二と囲って持久戦に構える駒組み例（21手目まで）",
-          highlight: "角交換を辞さず飛車を4筋へ途中下車せず2二へ振り、玉を4二・3二と囲って持久戦に構える駒組み例",
+          title: "ダイレクト向かい飛車 基本形：角交換から2二飛、玉を8二へ囲う",
+          players: "ダイレクト向かい飛車 基本形：角交換から2二飛、玉を8二へ囲う ― 角交換を辞さず飛車を4筋へ途中下車せず2二へ振り、玉を6二・7二・8二と左辺へ囲って持久戦に構える駒組み例（21手目まで）",
+          highlight: "角交換を辞さず飛車を4筋へ途中下車せず2二へ振り、玉を6二・7二・8二と左辺へ囲って持久戦に構える駒組み例",
           article: "https://note.com/shogi_memo",
           startAt: "end",
           jumps: [{ label: "△2二飛の直前（6手目）", ply: 5 },{ label: "▲7七銀の直前（19手目）", ply: 18 }],
           realEnd: 21,
           noteTitle: "この盤について",
-          note: "この盤はダイレクト向かい飛車 基本形：角交換から2二飛、玉を3二へ囲うの代表手順21手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月22日検証）。",
+          note: "この盤はダイレクト向かい飛車 基本形：角交換から2二飛、玉を8二へ囲うの代表手順21手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月22日検証）。",
           sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r7/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1+b5R1/LNSGKGSNL b b 5","lnsgkgsnl/1r7/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1S5R1/LN1GKGSNL w Bb 6","lnsgkgsnl/7r1/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1S5R1/LN1GKGSNL b Bb 7","lnsgkgsnl/7r1/pppppp1pp/6p2/7P1/2P6/PP1PPPP1P/1S5R1/LN1GKGSNL w Bb 8","lnsg1gsnl/3k3r1/pppppp1pp/6p2/7P1/2P6/PP1PPPP1P/1S5R1/LN1GKGSNL b Bb 9","lnsg1gsnl/3k3r1/pppppp1pp/6p2/7P1/2P6/PP1PPPP1P/1S3S1R1/LN1GKG1NL w Bb 10","lnsg1gsnl/2k4r1/pppppp1pp/6p2/7P1/2P6/PP1PPPP1P/1S3S1R1/LN1GKG1NL b Bb 11","lnsg1gsnl/2k4r1/pppppp1pp/6p2/7P1/2P1P4/PP1P1PP1P/1S3S1R1/LN1GKG1NL w Bb 12","lnsg1gsnl/1k5r1/pppppp1pp/6p2/7P1/2P1P4/PP1P1PP1P/1S3S1R1/LN1GKG1NL b Bb 13","lnsg1gsnl/1k5r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S5R1/LN1GKG1NL w Bb 14","lns2gsnl/1kg4r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S5R1/LN1GKG1NL b Bb 15","lns2gsnl/1kg4r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S1K3R1/LN1G1G1NL w Bb 16","lns2g1nl/1kg2s1r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S1K3R1/LN1G1G1NL b Bb 17","lns2g1nl/1kg2s1r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S5R1/LNKG1G1NL w Bb 18","ln3g1nl/1kgs1s1r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S5R1/LNKG1G1NL b Bb 19","ln3g1nl/1kgs1s1r1/pppppp1pp/6p2/7P1/2P1P4/PPSPSPP1P/7R1/LNKG1G1NL w Bb 20","ln3g1nl/1kgs1s1r1/1ppppp1pp/p5p2/7P1/2P1P4/PPSPSPP1P/7R1/LNKG1G1NL b Bb 21","ln3g1nl/1kgs1s1r1/1ppppp1pp/p5p2/7P1/2P1P4/PPSPSPP1P/1K5R1/LN1G1G1NL w Bb 22"]
         },
         "dm-attack24": {
-          title: "ダイレクト向かい飛車 攻め筋1：2四歩から同飛、2筋を突破する",
-          players: "ダイレクト向かい飛車 攻め筋1：2四歩から同飛、2筋を突破する ― 2四歩と飛車先を突いて同歩に同飛と取り返し、2三歩打に2二飛と引いて2六歩と位を取る手順例（26手目まで）",
-          highlight: "2四歩と飛車先を突いて同歩に同飛と取り返し、2三歩打に2二飛と引いて2六歩と位を取る手順例",
+          title: "ダイレクト向かい飛車 攻め筋1：2四歩から同銀、2筋に圧力をかける",
+          players: "ダイレクト向かい飛車 攻め筋1：2四歩から同銀、2筋に圧力をかける ― 2四歩と飛車先を突いて同歩に同銀と取り返し、2三歩打に同飛と取って2筋を開く手順例（26手目まで）",
+          highlight: "2四歩と飛車先を突いて同歩に同銀と取り返し、2三歩打に同飛と取って2筋を開く手順例",
           article: "https://note.com/shogi_memo",
           startAt: "end",
           jumps: [{ label: "△2四歩の直前（22手目）", ply: 21 },{ label: "△同銀の直前（24手目）", ply: 23 }],
           realEnd: 26,
           noteTitle: "この盤について",
-          note: "この盤はダイレクト向かい飛車 攻め筋1：2四歩から同飛、2筋を突破するの代表手順26手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月22日検証）。",
+          note: "この盤はダイレクト向かい飛車 攻め筋1：2四歩から同銀、2筋に圧力をかけるの代表手順26手を再現したものです。全手が合法手として通ること、全局面の駒数が両軍合わせて40枚であることを確認しています（2026年12月22日検証）。",
           sfens: ["lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 1","lnsgkgsnl/1r5b1/ppppppppp/9/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL w - 2","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P6/PP1PPPPPP/1B5R1/LNSGKGSNL b - 3","lnsgkgsnl/1r5b1/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1B5R1/LNSGKGSNL w - 4","lnsgkgsnl/1r7/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1+b5R1/LNSGKGSNL b b 5","lnsgkgsnl/1r7/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1S5R1/LN1GKGSNL w Bb 6","lnsgkgsnl/7r1/pppppp1pp/6p2/9/2P4P1/PP1PPPP1P/1S5R1/LN1GKGSNL b Bb 7","lnsgkgsnl/7r1/pppppp1pp/6p2/7P1/2P6/PP1PPPP1P/1S5R1/LN1GKGSNL w Bb 8","lnsg1gsnl/3k3r1/pppppp1pp/6p2/7P1/2P6/PP1PPPP1P/1S5R1/LN1GKGSNL b Bb 9","lnsg1gsnl/3k3r1/pppppp1pp/6p2/7P1/2P6/PP1PPPP1P/1S3S1R1/LN1GKG1NL w Bb 10","lnsg1gsnl/2k4r1/pppppp1pp/6p2/7P1/2P6/PP1PPPP1P/1S3S1R1/LN1GKG1NL b Bb 11","lnsg1gsnl/2k4r1/pppppp1pp/6p2/7P1/2P1P4/PP1P1PP1P/1S3S1R1/LN1GKG1NL w Bb 12","lnsg1gsnl/1k5r1/pppppp1pp/6p2/7P1/2P1P4/PP1P1PP1P/1S3S1R1/LN1GKG1NL b Bb 13","lnsg1gsnl/1k5r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S5R1/LN1GKG1NL w Bb 14","lns2gsnl/1kg4r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S5R1/LN1GKG1NL b Bb 15","lns2gsnl/1kg4r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S1K3R1/LN1G1G1NL w Bb 16","lns2g1nl/1kg2s1r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S1K3R1/LN1G1G1NL b Bb 17","lns2g1nl/1kg2s1r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S5R1/LNKG1G1NL w Bb 18","ln3g1nl/1kgs1s1r1/pppppp1pp/6p2/7P1/2P1P4/PP1PSPP1P/1S5R1/LNKG1G1NL b Bb 19","ln3g1nl/1kgs1s1r1/pppppp1pp/6p2/7P1/2P1P3P/PP1PSPP2/1S5R1/LNKG1G1NL w Bb 20","ln3g1nl/1kgs3r1/ppppppspp/6p2/7P1/2P1P3P/PP1PSPP2/1S5R1/LNKG1G1NL b Bb 21","ln3g1nl/1kgs3r1/ppppppspp/6p2/7P1/P1P1P3P/1P1PSPP2/1S5R1/LNKG1G1NL w Bb 22","ln3g1nl/1kgs3r1/pppppps1p/6pp1/7P1/P1P1P3P/1P1PSPP2/1S5R1/LNKG1G1NL b Bb 23","ln3g1nl/1kgs3r1/pppppps1p/6pP1/9/P1P1P3P/1P1PSPP2/1S5R1/LNKG1G1NL w BPb 24","ln3g1nl/1kgs3r1/pppppp2p/6ps1/9/P1P1P3P/1P1PSPP2/1S5R1/LNKG1G1NL b BPbp 25","ln3g1nl/1kgs3r1/pppppp1Pp/6ps1/9/P1P1P3P/1P1PSPP2/1S5R1/LNKG1G1NL w Bbp 26","ln3g1nl/1kgs5/pppppp1rp/6ps1/9/P1P1P3P/1P1PSPP2/1S5R1/LNKG1G1NL b Bb2p 27"]
         },
         "dm-hashiseme": {
@@ -2622,8 +2622,8 @@
         },
         "dm-sente": {
           title: "ダイレクト向かい飛車 発展形：先手番のダイレクト向かい飛車",
-          players: "ダイレクト向かい飛車 発展形：先手番のダイレクト向かい飛車 ― 先手番でも応用でき、角交換から8八飛と一気に振って玉を7八・8八と囲い、8六歩と飛車先を突く手順例（20手目まで）",
-          highlight: "先手番でも応用でき、角交換から8八飛と一気に振って玉を7八・8八と囲い、8六歩と飛車先を突く手順例",
+          players: "ダイレクト向かい飛車 発展形：先手番のダイレクト向かい飛車 ― 先手番でも応用でき、角交換から8八飛と一気に振って玉を6八・7八と囲い、8六歩と飛車先を突く手順例（20手目まで）",
+          highlight: "先手番でも応用でき、角交換から8八飛と一気に振って玉を6八・7八と囲い、8六歩と飛車先を突く手順例",
           article: "https://note.com/shogi_memo",
           startAt: "end",
           jumps: [{ label: "▲8八飛の直前（9手目）", ply: 8 },{ label: "▲8六歩の直前（15手目）", ply: 14 }],
